@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Sensitive keys and certificates
+*.pem
+*.key
+
+
+# Runtime storage data
+# Uploaded videos, HLS outputs, replicas and erasure-coded fragments
+storage-node/data/
+# Test artifacts
+gateway/sample.mp4
+storage-node/test.bin
